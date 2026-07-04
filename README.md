@@ -34,11 +34,6 @@ I am currently organizing my projects. A few selected repositories will be added
 |---|---|---|
 | [My Cloud Drive](https://github.com/Wayne0327Lim/my-cloud-drive) | 基于 Java / Spring Boot 的云盘系统学习与二次实现项目，围绕分片上传、秒传、文件预览、RBAC 权限、数据库初始化和 Docker 部署进行工程化整理 | Java / Spring Boot / MySQL / Redis / Docker |
 
-## GitHub Stats
-
-![Wayne's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wayne0327Lim&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wayne0327Lim&layout=compact&theme=github_dark&hide_border=true)
 
 ## Contact
 
