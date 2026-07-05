@@ -38,7 +38,7 @@ I am currently organizing my projects. A few selected repositories will be added
 ## Contact
 
 - GitHub: [@Wayne0327Lim](https://github.com/Wayne0327Lim)
-- Email: `2638656598@qq.com`
+- Email: [2638656598@qq.com](mailto:2638656598@qq.com)
 
 ---
 
